@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">گوشی‌سنج</string>
+    <string name="tab_advisor">مشاور خرید</string>
+    <string name="tab_analyzer">بررسی موشکافانه</string>
+    <string name="tab_compare">مقایسه دقیق</string>
+
+    <string name="advisor_hero_title">گوشی ایده‌آلت رو دقیق پیدا کن</string>
+    <string name="advisor_hero_subtitle">انتظاراتت رو بنویس تا قیمت بازار ایران، لینک خرید معتبر و داده‌های آزمایشگاهی جهانی رو یکجا برات تحلیل کنیم</string>
+    <string name="advisor_input_label">انتظاراتت از گوشی چیه؟</string>
+    <string name="advisor_input_placeholder">مثلاً: دوربین عالی در شب، باتری بالای ۵۰۰۰، صفحه ۱۲۰ هرتز بدون پرش چشم، گیمینگ روان و ۵G ایران...</string>
+    <string name="advisor_budget_title">بازه بودجه (تومان)</string>
+    <string name="advisor_priorities_title">اولویت‌های کلیدی تو</string>
+    <string name="advisor_brands_title">برندهای دلخواه (اختیاری)</string>
+    <string name="advisor_search_cta">جستجو در فروشگاه‌های ایران و تحلیل جهانی</string>
+    <string name="advisor_searching">در حال جستجوی زنده فروشگاه‌های ایران و تحلیل بنچمارک‌های جهانی...</string>
+    <string name="advisor_results_title">بهترین پیشنهادها برای تو</string>
+    <string name="advisor_recent_searches">جستجوهای اخیر</string>
+
+    <string name="analyzer_title">آزمایشگاه بررسی موشکافانه</string>
+    <string name="analyzer_subtitle">نام هر گوشی را وارد کن تا مشخصات ریز سخت‌افزاری، تست‌های جهانی (GSMArena، DxOMark، Notebookcheck) و قیمت بازار ایران را ببینی</string>
+    <string name="analyzer_input_placeholder">مثلاً: Samsung Galaxy S24 Ultra یا Xiaomi 14T Pro</string>
+    <string name="analyzer_cta">شروع بررسی موشکافانه</string>
+    <string name="analyzer_loading">در حال استخراج داده‌های جهانی و قیمت‌های بازار ایران...</string>
+    <string name="analyzer_followup_label">سؤال موشکافانه درباره این گوشی بپرس</string>
+    <string name="analyzer_followup_placeholder">مثلاً: توی پابجی افت فریم داره؟ یا رجیستری و ۵G چطوره؟</string>
+
+    <string name="compare_title">مقایسه موشکافانه رو در رو</string>
+    <string name="compare_subtitle">دو گوشی را بر اساس بنچمارک‌های دقیق جهانی، کیفیت سنسورها، پایداری حرارتی و ارزش خرید در بازار ایران مقایسه کن</string>
+    <string name="compare_phone_a_label">گوشی اول</string>
+    <string name="compare_phone_b_label">گوشی دوم</string>
+    <string name="compare_cta">مقایسه موشکافانه</string>
+    <string name="compare_loading">در حال مقایسه داده‌های آزمایشگاهی و قیمت بازار ایران...</string>
+    <string name="compare_only_diffs">فقط تفاوت‌های کلیدی</string>
+    <string name="compare_all_specs">همه مشخصات</string>
+
+    <string name="action_deep_dive">بررسی موشکافانه</string>
+    <string name="action_add_compare">مقایسه</string>
+    <string name="action_added_compare">در لیست مقایسه</string>
+    <string name="action_buy_link">مشاهده و خرید</string>
+    <string name="action_retry">تلاش مجدد</string>
+    <string name="action_back">بازگشت</string>
+
+    <string name="section_iran_stores">قیمت و لینک خرید در فروشگاه‌های ایران</string>
+    <string name="section_live_sources">منابع زنده وب</string>
+    <string name="section_global_scores">امتیازهای آزمایشگاهی جهانی</string>
+    <string name="section_pros">نقاط قوت کلیدی</string>
+    <string name="section_cons">نقاط ضعف پنهان و نکات ریز</string>
+    <string name="section_iran_market">وضعیت در بازار ایران (آنتن‌دهی، رجیستری و فروش مجدد)</string>
+
+    <string name="cd_hero_banner">تصویر آزمایشگاه هوشمند گوشی</string>
+    <string name="cd_compare_banner">تصویر مقایسه دو گوشی هوشمند</string>
+    <string name="cd_open_store">باز کردن لینک فروشگاه</string>
+    <string name="cd_clear_input">پاک کردن متن</string>
+    <string name="cd_send_question">ارسال پرسش فنی</string>
+    <string name="cd_swap_phones">جابه‌جایی دو گوشی</string>
+    <string name="cd_toggle_theme">تغییر حالت روشن و تاریک</string>
+</resources>

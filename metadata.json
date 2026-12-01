@@ -1,0 +1,6 @@
+{
+  "name": "گوشی‌سنج",
+  "description": "دستیار هوشمند خرید گوشی موبایل با جستجوی قیمت و لینک فروشگاه‌های ایرانی و مقایسه موشکافانه بر اساس داده‌های جهانی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
